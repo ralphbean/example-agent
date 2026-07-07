@@ -24,7 +24,7 @@ The agent never writes to GitHub directly — all mutations happen in the post-s
 
 ## Prerequisites
 
-- [fullsend](https://github.com/fullsend-ai/fullsend) CLI
+- [fullsend](https://github.com/fullsend-ai/fullsend/releases) CLI
 - `gh` CLI, authenticated (`gh auth login`)
 - GCP credentials for Vertex AI inference:
   - `GOOGLE_APPLICATION_CREDENTIALS` pointing to a service account JSON
